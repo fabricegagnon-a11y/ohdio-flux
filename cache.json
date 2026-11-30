@@ -39868,5 +39868,19 @@
   "tailles": {
    "10821280": 58966110
   }
+ },
+ "1292922": {
+  "titre": "Lundi 30 nov. 2026 : David Thibodeau et Hugues Sweeney",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292922/lundi-30-nov-2026-david-thibodeau-et-hugues-sweeney",
+  "resume": "Olivier nous fait écouter la musique de l’avocat et ancien rappeur Lawrence David. David Thibodeau explique comment s’acheter une île. Et le PDG de Télé-Québec, Hugues Sweeney, justifie le changement de cap de la chaîne.",
+  "duree": 2497,
+  "diffuse_le": "2026-11-30T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10823422": "https://rcavmedias-download.akamaized.net/mp4/f83f455d-bcc7-4c12-b8ce-48ddc56f222e/2026-11-30_14_16_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10823422": 47899453
+  }
  }
 }
