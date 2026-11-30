@@ -39882,5 +39882,19 @@
   "tailles": {
    "10823422": 47899453
   }
+ },
+ "1242886": {
+  "titre": "Le Bloc populaire, un parti né de l’opposition à la conscription de 1942",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242886/lundi-30-novembre-2026",
+  "resume": "Le Bloc populaire est né de l’opposition à la conscription de 1942, et s’inspirait des idées d’Henri Bourassa. L’historien Pierre B. Berthelot explique pourquoi les succès de ce parti ont été limités.",
+  "duree": 1380,
+  "diffuse_le": "2026-11-30T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10823489": "https://rcavmedias-download.akamaized.net/mp4/afe4a1e5-964e-4cb2-b5ab-639a6352fb05/2026-11-30_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10823489": 30173675
+  }
  }
 }
