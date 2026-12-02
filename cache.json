@@ -39952,5 +39952,33 @@
   "tailles": {
    "10823172": 36925305
   }
+ },
+ "1242942": {
+  "titre": "La guignolée, une vieille tradition bien de chez nous",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242942/la-guignolee-une-vieille-tradition-bien-de-chez-nous",
+  "resume": "Les origines de la guignolée sont nébuleuses, mais elle s’est imposée très tôt en Nouvelle-France. Même les racines de son nom sont mystérieuses et lointaines, quelque part entre les druides et l’Espagne du Moyen-Âge, comme le raconte l’historienne Lucia Ferretti.",
+  "duree": 1380,
+  "diffuse_le": "2026-12-02T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10825537": "https://rcavmedias-download.akamaized.net/mp4/0d2442c3-69b5-4399-ba13-2fbf7a15b359/2026-12-02_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10825537": 30177276
+  }
+ },
+ "1293573": {
+  "titre": "Mercredi 2 déc. 2026 : Magali Picard et Justine Philie",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293573/mercredi-2-dec-2026-magali-picard-et-justine-philie",
+  "resume": "Justine Philie parle du passé de rappeur de l’avocat Lawrence David. Et Magali Picard défend le salaire des cols bleus et commente la photo de six d'entre eux en train de planter un arbre.",
+  "duree": 1997,
+  "diffuse_le": "2026-12-02T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10825414": "https://rcavmedias-download.akamaized.net/mp4/d14a64f3-84c0-4bc8-80f6-bc1c0ce13f6e/2026-12-02_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10825414": 39972069
+  }
  }
 }
