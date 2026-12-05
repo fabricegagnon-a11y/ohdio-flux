@@ -40053,5 +40053,19 @@
   "tailles": {
    "10827619": 42498330
   }
+ },
+ "1294151": {
+  "titre": "Le meilleur de la semaine du 30 novembre 2026",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294151/le-meilleur-de-la-semaine-du-30-novembre-2026",
+  "resume": "Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’acquisition des Expos de Montréal par Jeffrey Loria, le refus de Rosa Parks de céder sa place dans un autobus, la bataille d’Austerlitz et l’arrivée de l’ayatollah Khomeini comme guide suprême de l’Iran.",
+  "duree": 5308,
+  "diffuse_le": "2026-12-05T02:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10827249": "https://rcavmedias-download.akamaized.net/mp4/8ff0f078-86cf-4377-ab40-821e98b5f2ee/2026-12-04_10_21_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10827249": 92507358
+  }
  }
 }
