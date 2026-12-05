@@ -40067,5 +40067,19 @@
   "tailles": {
    "10827249": 92507358
   }
+ },
+ "1294302": {
+  "titre": "Samedi 5 déc. 2026 : Olivier Niquet en brochette",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1294302/samedi-5-dec-2026-olivier-niquet-en-brochette",
+  "resume": "La mairesse de Montréal, Soraya Martinez Ferrada, accuse les anciennes administrations de ne pas avoir assez augmenté les taxes, alors qu’elle promettait l’an dernier à Infoman de ne jamais utiliser cette excuse. François Lambert dénonce le salaire des employés de la Ville de Montréal qu’il considère comme trop élevé, en expliquant s’être brûlé les foufounes dans des toilettes publiques. Et Éric Duhaime défend le député conservateur Guillaume Langlois, lequel a reçu l’aide de patients en désintox lors de sa campagne électorale.",
+  "duree": 2350,
+  "diffuse_le": "2026-12-05T12:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10827718": "https://rcavmedias-download.akamaized.net/mp4/f7a9b555-b54c-4be6-88b8-5b71a0f1b772/2026-12-04_15_40_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10827718": 45569054
+  }
  }
 }
