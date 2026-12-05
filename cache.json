@@ -40081,5 +40081,19 @@
   "tailles": {
    "10827718": 45569054
   }
+ },
+ "1294409": {
+  "titre": "L’affaire du Kraft Dinner et les encouragements de Céline",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard/1294409/leane-labreche-dor-mathieu-pichette-louise-richer",
+  "resume": "Cette semaine, Pierre Brassard reçoit Léane Labrèche-Dor, Mathieu Pichette et Louise Richer, qui doivent répondre à des questions sur : la mairesse et l’affaire du Kraft Dinner, une livraison spéciale pour Joshua Kutryk, l’ancienne vie de Lawrence David, un vol en Afrique du Sud, une nouvelle guêpe québécoise, les déboires de Netflix et les encouragements de Céline Dion dans le vestiaire du CH.",
+  "duree": 3194,
+  "diffuse_le": "2026-12-05T18:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10828224": "https://rcavmedias-download.akamaized.net/mp4/a8c67b83-f9f7-4195-b411-0e60bfb9e386/2026-12-05_11_47_00_repeterlaquestionwweb_0000_128.mp4"
+  },
+  "tailles": {
+   "10828224": 58951246
+  }
  }
 }
