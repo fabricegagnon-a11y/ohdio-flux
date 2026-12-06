@@ -40095,5 +40095,19 @@
   "tailles": {
    "10828224": 58951246
   }
+ },
+ "1294294": {
+  "titre": "Le dangereux pouvoir des géants de la tech, avec Giuliano da Empoli ",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1294294/le-dangereux-pouvoir-des-geants-de-la-tech-avec-giuliano-da-empoli",
+  "resume": "La ligne est très mince entre la réalité et la fiction dans l'œuvre de l'auteur Giuliano da Empoli. Dans son plus récent roman, Le fondateur , l'ancien conseiller politique se penche sur le tournant militaire de la tech en s'inspirant de Peter Thiel et de son entreprise Palantir, spécialisée dans le renseignement et l’analyse de données. Les géants de la tech tueront-ils la démocratie?",
+  "duree": 3682,
+  "diffuse_le": "2026-12-06T16:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10827696": "https://rcavmedias-download.akamaized.net/mp4/d10c4a3e-00de-4312-ac7e-8de2822ad80e/2026-12-04_15_10_00_horsdesondespatriceroyohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10827696": 66681630
+  }
  }
 }
