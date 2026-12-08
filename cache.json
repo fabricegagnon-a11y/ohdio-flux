@@ -40165,5 +40165,19 @@
   "tailles": {
    "10830403": 43688730
   }
+ },
+ "1243065": {
+  "titre": "La prise de Québec par les frères Kirke en 1629, un fait méconnu de l’histoire",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243065/mardi-8-decembre-2026",
+  "resume": "En juillet 1629, les frères Kirke ont forcé Samuel de Champlain à céder Québec à l’Angleterre. L’historien Éric Bédard explique pourquoi cette première conquête est largement méconnue dans l’histoire de la Nouvelle-France.",
+  "duree": 1380,
+  "diffuse_le": "2026-12-08T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10830489": "https://rcavmedias-download.akamaized.net/mp4/bd8a3a9f-bf9f-41f3-a40e-ce4ff1039eeb/2026-12-08_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10830489": 30175546
+  }
  }
 }
