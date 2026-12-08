@@ -40137,5 +40137,19 @@
   "tailles": {
    "10829379": 36363822
   }
+ },
+ "1294687": {
+  "titre": "7 décembre 1941&nbsp;: l’attaque de Pearl Harbor",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294687/7-decembre-1941-lattaque-de-pearl-harbor",
+  "resume": "L’attaque de la base militaire navale américaine de Pearl Harbor est la deuxième attaque la plus meurtrière sur le sol américain après les attentats du 11 septembre. L’historien Sébastien Vincent explique pourquoi le Japon s’en est pris aux États-Unis, et Jean-Sébastien Girard nous lit le journal de sa grand-mère Yvette, qui, le 7 décembre 1983, est allée acheter un cadeau au Canadienne Taiyeur .",
+  "duree": 2065,
+  "diffuse_le": "2026-12-07T23:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10829476": "https://rcavmedias-download.akamaized.net/mp4/eff35989-b276-412e-b7c4-6acdc61281d1/2026-12-07_15_30_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10829476": 41042589
+  }
  }
 }
