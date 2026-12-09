@@ -40193,5 +40193,33 @@
   "tailles": {
    "10830036": 36042371
   }
+ },
+ "1243082": {
+  "titre": "La création de l’UNICEF après la Seconde Guerre mondiale",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243082/la-creation-de-lunicef-apres-la-seconde-guerre-mondiale",
+  "resume": "Le Fonds des Nations unies pour l'enfance (UNICEF) a été créé après la Seconde Guerre mondiale pour aider les jeunes victimes de ce conflit. Dès les années 1950, son mandat s’est étendu à l’assistance aux enfants dans le monde. L’UNICEF, c’est surtout une organisation de terrain , indique François Audet, directeur de l’Institut d’études internationales de Montréal et de l’Observatoire canadien sur les crises et l'action humanitaire (OCCAH).",
+  "duree": 1380,
+  "diffuse_le": "2026-12-09T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10831496": "https://rcavmedias-download.akamaized.net/mp4/d1e876e4-98a3-4884-a515-f1fa035c01ce/2026-12-09_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10831496": 30173551
+  }
+ },
+ "1295177": {
+  "titre": "Mercredi 9 déc. 2026 : Jean-Sébastien Girard, Simon-Olivier Lorange et Victor Armony",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295177/mercredi-9-dec-2026-jean-sebastien-girard-simon-olivier-lorange-et-victor-armony",
+  "resume": "Olivier résume le scandale survenu au Centre Bell. Jean-Sébastien raconte son voyage à Londres. Simon-Olivier Lorange dit ce qu’on peut faire pour aider le CH. Et Victor Armony parle d’un rapport sur le profilage racial au SPVQ.",
+  "duree": 1888,
+  "diffuse_le": "2026-12-09T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10831430": "https://rcavmedias-download.akamaized.net/mp4/037f49b6-cdf6-4c46-84f2-b92036b417ff/2026-12-09_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10831430": 38232473
+  }
  }
 }
