@@ -40179,5 +40179,19 @@
   "tailles": {
    "10830489": 30175546
   }
+ },
+ "1294770": {
+  "titre": "8 décembre 1980 : la mort de John Lennon",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294770/8-decembre-1980-la-mort-de-john-lennon",
+  "resume": "Vers 22 h 50, le 8 décembre 1980, John Lennon est assassiné devant chez lui, à New York. La professeure de musicologie Vanessa Blais-Tremblay raconte qu’à 40 ans, l’ancien Beatles entamait une nouvelle étape de sa carrière, lui qui venait tout juste de sortir son premier album après cinq ans loin des projecteurs. Jean-Sébastien Girard lit le palpitant journal de sa grand-mère Yvette, qui, le 8 décembre 1984, avait lavé sa vaisselle, et à pareille date un an plus tard, faisait le ménage de sa maison.",
+  "duree": 1750,
+  "diffuse_le": "2026-12-08T23:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10830036": "https://rcavmedias-download.akamaized.net/mp4/01f823a8-943a-4088-89f5-df85f415f73e/2026-12-08_09_38_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10830036": 36042371
+  }
  }
 }
