@@ -4592,7 +4592,10 @@
   },
   "tailles": {
    "8768608": 30178051
-  }
+  },
+  "rediffusions": [
+   "2026-12-11T20:06:00+00:00"
+  ]
  },
  "1090326": {
   "titre": "Les 50&nbsp;ans du Complexe Desjardins, symbole de la finance francophone",
@@ -40276,6 +40279,20 @@
   },
   "tailles": {
    "10830042": 39219535
+  }
+ },
+ "1295797": {
+  "titre": "Vendredi 11 déc. 2026 : Anne-France Goldwater et Pierre Brassard",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295797/vendredi-11-dec-2026-anne-france-goldwater-et-pierre-brassard",
+  "resume": "Olivier nous fait écouter les parlementaires à l’Assemblée nationale qui semblent être en rodage. Anne-France Goldwater explique que la réforme du droit de la famille est une catastrophe. Et Pierre Brassard a quelques suggestions pour rendre James Bond plus québécois.",
+  "duree": 1770,
+  "diffuse_le": "2026-12-11T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10833490": "https://rcavmedias-download.akamaized.net/mp4/978bbdea-0b35-4207-8bb9-e9045c529acc/2026-12-11_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10833490": 36359921
   }
  }
 }
