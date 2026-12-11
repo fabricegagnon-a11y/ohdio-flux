@@ -40263,5 +40263,19 @@
   "tailles": {
    "10832536": 40957882
   }
+ },
+ "1294776": {
+  "titre": "10 décembre 1868 : le premier feu de circulation",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294776/10-decembre-1868-le-premier-feu-de-circulation",
+  "resume": "À Londres, en 1868, les parlementaires arrivaient souvent en retard au travail, incapables de traverser l’intersection en raison de la congestion. C’est pour cette raison qu’a été inventé le premier feu de circulation. Pierre Barrieau, spécialiste de l’histoire des transports, explique comment il fonctionnait (avant qu’il n’explose!) et comment les feux de circulation ont évolué au fil du temps. Julien Normand, pour sa part, nous dit pourquoi le Bhoutan est le seul pays à ne pas en avoir.",
+  "duree": 1950,
+  "diffuse_le": "2026-12-10T23:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10830042": "https://rcavmedias-download.akamaized.net/mp4/1493dade-c74a-4aaf-b4f9-33b96f14bc0f/2026-12-08_09_42_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10830042": 39219535
+  }
  }
 }
