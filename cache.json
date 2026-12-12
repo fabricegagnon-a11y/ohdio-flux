@@ -40294,5 +40294,19 @@
   "tailles": {
    "10833490": 36359921
   }
+ },
+ "1295553": {
+  "titre": "Le meilleur de la semaine du 7 décembre 2026",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1295553/le-meilleur-de-la-semaine-du-7-decembre-2026",
+  "resume": "Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’attaque de Pearl Harbor, la mort de John Lennon, le feu vert de la Cour suprême au mariage gai et le premier feu de circulation.",
+  "duree": 4948,
+  "diffuse_le": "2026-12-12T02:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10832602": "https://rcavmedias-download.akamaized.net/mp4/087a3061-677c-40fe-ac8b-371e9abebb10/2026-12-10_15_41_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10832602": 86782573
+  }
  }
 }
