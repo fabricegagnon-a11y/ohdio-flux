@@ -40322,5 +40322,19 @@
   "tailles": {
    "10833568": 46189791
   }
+ },
+ "1295924": {
+  "titre": "Les pets de chevaux et la bière à l’IA",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard/1295924/titre",
+  "resume": "Cette semaine, Pierre Brassard reçoit Suzie Bouchard, Irdens Exantus et Christian Bégin, qui doivent répondre à des questions sur : le remède de Michelle Obama contre le vieillissement de Jennifer Lopez, un joueur de hockey qui doute de l’alunissage, de la bière sans alcool concoctée par l’intelligence artificielle, l’interdiction des boissons énergisantes, les pets carburants des chevaux, la nouvelle vie texane de Joey le kangourou, et les codes QR coquins de Xerox.",
+  "duree": 3194,
+  "diffuse_le": "2026-12-12T18:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10834068": "https://rcavmedias-download.akamaized.net/mp4/6a61a82e-cd9b-49b8-b197-15f3f620bc58/2026-12-12_11_20_00_repeterlaquestionwweb_0000_128.mp4"
+  },
+  "tailles": {
+   "10834068": 58951896
+  }
  }
 }
