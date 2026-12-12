@@ -40308,5 +40308,19 @@
   "tailles": {
    "10832602": 86782573
   }
+ },
+ "1295828": {
+  "titre": "Samedi 12 déc. 2026 : Olivier Niquet en brochette",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295828/samedi-12-dec-2026-olivier-niquet-en-brochette",
+  "resume": "Le maire de Shawinigan, Yves Lévesque, s’adresse à Gene Simmons, de Kiss, en se vantant d’être plus badass que lui. Mark Carney félicite la nouvelle députée libérale Chantal Soucy, qu’il rebaptise Sushi . Et un scandale éclate au Centre Bell lorsque deux personnes se chicanent pour un bâton de hockey que Nick Suzuki a donné à la fin du match du Canadien.",
+  "duree": 2389,
+  "diffuse_le": "2026-12-12T12:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10833568": "https://rcavmedias-download.akamaized.net/mp4/31d6f891-c022-450b-bc59-85d4cfd5a08b/2026-12-11_15_18_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10833568": 46189791
+  }
  }
 }
