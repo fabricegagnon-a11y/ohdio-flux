@@ -40336,5 +40336,33 @@
   "tailles": {
    "10834068": 58951896
   }
+ },
+ "1243183": {
+  "titre": "Catherine II, l’impératrice à l’origine de la Russie moderne",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243183/lundi-14-decembre-2026",
+  "resume": "Rien ne prédestinait Sophie Frédérique, princesse issue d’une minuscule principauté allemande, à devenir la Grande Catherine. Mariée sans amour à l’héritier du trône russe, elle s’impose par la ruse et prend le pouvoir en forçant l’abdication de son époux, Pierre III. L’historien Jean Lévesque décortique les multiples facettes de cette souveraine redoutable du 18 e siècle.",
+  "duree": 1380,
+  "diffuse_le": "2026-12-14T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10835316": "https://rcavmedias-download.akamaized.net/mp4/86a092ba-b2af-4024-b5ae-7e9c46e9aa4b/2026-12-14_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10835316": 30172985
+  }
+ },
+ "1296264": {
+  "titre": "Lundi 14 déc. 2026 : Simon-Olivier Lorange et Nada Boumeftah",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296264/lundi-14-dec-2026-simon-olivier-lorange-et-nada-boumeftah",
+  "resume": "Olivier nous fait écouter les chefs de parti de l'Assemblée nationale qui s'offrent des cadeaux. Simon-Olivier Lorange nous dit quels cadeaux il offrirait aux joueurs du Canadien de Montréal. Et la députée libérale Nada Boumeftah parle de ses premiers jours en politique et de ses priorités.",
+  "duree": 2052,
+  "diffuse_le": "2026-12-14T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10835251": "https://rcavmedias-download.akamaized.net/mp4/c83feec0-4d03-40fc-b652-22b69c37d1c6/2026-12-14_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10835251": 40846459
+  }
  }
 }
