@@ -40364,5 +40364,19 @@
   "tailles": {
    "10835251": 40846459
   }
+ },
+ "1295574": {
+  "titre": "14 décembre 1582 : l’adoption du calendrier grégorien",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1295574/14-decembre-1582-ladoption-du-calendrier-gregorien",
+  "resume": "À l’automne 1582, le pape Grégoire XIII instaure, dans les pays catholiques en Europe, le calendrier que l’on connaît aujourd’hui. La doctorante en histoire Ariane Godbout explique pourquoi le calendrier julien, introduit par Jules César, a été abandonné au profit du calendrier grégorien. Lors de ce changement, la France se couche le 9 décembre et se réveille… le 20 décembre! De son côté, Jérôme Arsenault s’intéresse à Nostradamus, né le 14 décembre 1503, célèbre pour ses prédictions.",
+  "duree": 1720,
+  "diffuse_le": "2026-12-14T23:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10832641": "https://rcavmedias-download.akamaized.net/mp4/e5f92d57-3ad8-444d-8b39-d81e8c54dc58/2026-12-10_16_15_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10832641": 35576425
+  }
  }
 }
