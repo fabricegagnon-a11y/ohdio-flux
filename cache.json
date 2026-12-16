@@ -40406,5 +40406,19 @@
   "tailles": {
    "10836175": 36358164
   }
+ },
+ "1296061": {
+  "titre": "15 décembre 2000 : la fermeture de la centrale nucléaire de Tchernobyl",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296061/15-decembre-2000-la-fermeture-de-la-centrale-nucleaire-de-tchernobyl",
+  "resume": "Quatorze ans après l’explosion à Tchernobyl, survenue le 26 avril 1986, la centrale nucléaire ferme ses portes, le 15 décembre 2000. Guy Marleau, professeur en génie physique et nucléaire, explique pourquoi les trois réacteurs restants ont continué de fonctionner malgré la catastrophe. Camille Laurin-Desjardins s’intéresse de son côté à la théorie du complot qui émerge à la mort de Walt Disney, le 15 décembre 1966.",
+  "duree": 1865,
+  "diffuse_le": "2026-12-15T23:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10834861": "https://rcavmedias-download.akamaized.net/mp4/6df69dae-f7d7-4ab4-848a-c40c5765ad91/2026-12-14_09_25_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10834861": 37873468
+  }
  }
 }
