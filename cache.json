@@ -40420,5 +40420,19 @@
   "tailles": {
    "10834861": 37873468
   }
+ },
+ "1296947": {
+  "titre": "Mercredi 16 déc. 2026 : Jean-Sébastien Girard, Paul Journet, Josée Boileau et Raymond Chrétien",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296947/mercredi-16-dec-2026-jean-sebastien-girard-paul-journet-josee-boileau-et-raymond-chretien",
+  "resume": "Paul Journet et Josée Boileau commentent les révélations sur la ministre Anne Nguyen et le président de l’Assemblée nationale, Jean-François Arsenault. Et l’ex-diplomate Raymond Chrétien parle du G20.",
+  "duree": 1993,
+  "diffuse_le": "2026-12-16T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10837338": "https://rcavmedias-download.akamaized.net/mp4/709237ac-2a6d-4649-bb7c-0b898d6a5135/2026-12-16_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10837338": 39915281
+  }
  }
 }
