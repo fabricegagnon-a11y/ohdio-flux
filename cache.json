@@ -40434,5 +40434,19 @@
   "tailles": {
    "10837338": 39915281
   }
+ },
+ "1243227": {
+  "titre": "Le catalogue, témoin de l’évolution de notre société de consommation",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243227/mercredi-16-decembre-2026",
+  "resume": "Le catalogue nous rappelle de beaux souvenirs. En le feuilletant, bien des gens ont passé des heures à rêver et à anticiper les cadeaux de Noël. L’historienne Joanne Burgess raconte comment il est lié à l’arrivée du transport moderne et au développement des régions au Canada.",
+  "duree": 1380,
+  "diffuse_le": "2026-12-16T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10837412": "https://rcavmedias-download.akamaized.net/mp4/890580a3-3148-4cbd-866c-a46cd96e1469/2026-12-16_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10837412": 30173554
+  }
  }
 }
