@@ -26,3 +26,8 @@ https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard
 
 # L'histoire (est encore jeune) (Jean-Philippe Wauthier)
 https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune
+
+# Contact — avec Stéphan Bureau (pas un balado OHdio : hébergé chez Omny,
+# flux officiel plafonné à 100 épisodes ; rcrss.py reconstruit le catalogue
+# complet depuis janvier 2023 via l'API publique d'Omny)
+contact-stephan-bureau

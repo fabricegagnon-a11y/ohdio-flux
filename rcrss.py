@@ -35,6 +35,13 @@ les 1 000 épisodes les plus récents d'un balado : il construit un second
 flux avec tous les épisodes du flux principal sauf les 1 000 plus récents,
 de sorte qu'aucun épisode ne devienne jamais inaccessible. Un épisode entré
 dans les archives n'en sort jamais.
+
+Le fichier de liste peut aussi contenir la ligne spéciale
+« contact-stephan-bureau » : le balado Contact, avec Stéphan Bureau, n'est
+pas un balado OHdio mais un balado hébergé chez Omny, dont le flux officiel
+est plafonné aux 100 épisodes les plus récents. Le programme reconstruit
+alors le catalogue complet (depuis janvier 2023) à partir de l'API
+publique d'Omny, dans contact-stephan-bureau.xml.
 """
 
 import argparse
@@ -939,6 +946,269 @@ def traiter_emission(url_emission, options, cache, chemin_cache=None):
 
 
 # ---------------------------------------------------------------------------
+# Contact (Stéphan Bureau) — balado hébergé chez Omny
+# ---------------------------------------------------------------------------
+#
+# Contact, avec Stéphan Bureau (Les Productions de la Tête Chercheuse),
+# est hébergé chez Omny. Son flux officiel est plafonné aux 100 épisodes
+# les plus récents : dans Pocket Casts, rien n'existe avant février 2024,
+# alors que le balado a commencé en janvier 2023. L'API publique d'Omny
+# (la même que celle du lecteur web) donne en revanche la liste complète
+# des clips, avec leur fichier audio direct. On reconstruit donc le flux
+# complet, sur le même modèle que les flux OHdio.
+#
+# Les GUID reprennent l'identifiant Omny du clip : c'est déjà le GUID du
+# flux officiel, donc Pocket Casts reconnaît les épisodes déjà connus
+# (progression d'écoute conservée) et seuls les épisodes retrouvés
+# apparaissent comme nouveaux.
+#
+# Déclenchement : la ligne « contact-stephan-bureau » dans le fichier de
+# liste (voir emissions.txt). Le workflow GitHub Actions régénère ainsi
+# ce flux en même temps que les flux OHdio, sans modification.
+
+CONTACT_CLE_LISTE = "contact-stephan-bureau"
+CONTACT_FICHIER = "contact-stephan-bureau.xml"
+CONTACT_ORG = "bf51a523-1f9d-4e51-9cdf-a8d501394d60"
+CONTACT_PROGRAMME = "5d2ac7a2-858e-4b84-9a7f-af96016df29f"
+CONTACT_PLAYLIST = "3da7da33-3969-4998-a6fa-af970129f077"
+CONTACT_FLUX_OFFICIEL = (
+    "https://www.omnycontent.com/d/playlist/"
+    f"{CONTACT_ORG}/{CONTACT_PROGRAMME}/{CONTACT_PLAYLIST}/podcast.rss"
+)
+CONTACT_API_CLIPS = (
+    f"https://api.omny.fm/orgs/{CONTACT_ORG}"
+    f"/programs/{CONTACT_PROGRAMME}/clips"
+)
+# Métadonnées de repli si le flux officiel est injoignable (relevées le
+# 2026-12-16) ; en temps normal, elles sont reprises du flux officiel.
+CONTACT_DEFAUTS = {
+    "titre": "Contact - avec Stéphan Bureau",
+    "lien": "https://www.qub.radio/balados",
+    "description": (
+        "Stéphan Bureau mène de longs entretiens avec des invités qui "
+        "pensent, créent ou façonnent notre monde. Dans l'air du temps "
+        "sans être dans l'actualité brûlante, Contact se veut une tribune "
+        "plurielle pour sortir des sentiers battus du prêt-à-penser."
+    ),
+    "langue": "fr-CA",
+    "copyright": "Les Productions de la Tête Chercheuse Inc.",
+    "auteur": "Les Productions de la Tête Chercheuse Inc.",
+    "explicite": "clean",
+    "categorie": "Society & Culture",
+    "image": (
+        "https://www.omnycontent.com/d/programs/"
+        f"{CONTACT_ORG}/{CONTACT_PROGRAMME}/image.jpg"
+        "?t=1706562609&size=Large"
+    ),
+}
+
+
+def _contact_metadonnees_et_tailles():
+    """Métadonnées de la chaîne et tailles d'enclosure du flux officiel.
+
+    Renvoie (métadonnées, {guid: taille en octets}). En cas d'échec de
+    récupération, les métadonnées de repli sont utilisées et les tailles
+    seront estimées à partir des durées.
+    """
+    meta = dict(CONTACT_DEFAUTS)
+    tailles = {}
+    try:
+        canal = ET.fromstring(http_get(CONTACT_FLUX_OFFICIEL)).find("channel")
+    except Exception:
+        return meta, tailles
+    if canal is None:
+        return meta, tailles
+
+    def texte(chemin):
+        valeur = canal.findtext(chemin)
+        return valeur.strip() if valeur and valeur.strip() else None
+
+    meta["titre"] = texte("title") or meta["titre"]
+    meta["lien"] = texte("link") or meta["lien"]
+    resume = texte(f"{{{ITUNES_NS}}}summary")
+    if resume:
+        meta["description"] = resume
+    meta["langue"] = texte("language") or meta["langue"]
+    meta["copyright"] = texte("copyright") or meta["copyright"]
+    meta["auteur"] = texte(f"{{{ITUNES_NS}}}author") or meta["auteur"]
+    meta["explicite"] = texte(f"{{{ITUNES_NS}}}explicit") or meta["explicite"]
+    categorie = canal.find(f"{{{ITUNES_NS}}}category")
+    if categorie is not None and categorie.get("text"):
+        meta["categorie"] = categorie.get("text")
+    image = canal.find(f"{{{ITUNES_NS}}}image")
+    if image is not None and image.get("href"):
+        meta["image"] = image.get("href")
+    for item in canal.findall("item"):
+        guid = item.findtext("guid")
+        enclosure = item.find("enclosure")
+        if guid and enclosure is not None:
+            try:
+                tailles[guid.strip()] = int(enclosure.get("length"))
+            except (TypeError, ValueError):
+                pass
+    return meta, tailles
+
+
+def _contact_clips():
+    """Tous les clips du programme Contact via l'API publique d'Omny."""
+    clips = []
+    url = CONTACT_API_CLIPS + "?pageSize=200"
+    while url:
+        data = http_get_json(url)
+        if not data or "Clips" not in data:
+            raise FetchError(f"réponse Omny illisible pour {url}")
+        clips.extend(data.get("Clips") or [])
+        curseur = data.get("Cursor")
+        url = (
+            CONTACT_API_CLIPS + "?pageSize=200&cursor="
+            + urllib.parse.quote(str(curseur))
+            if curseur
+            else None
+        )
+    return clips
+
+
+def _contact_date(texte):
+    """« 2023-01-27T18:06:44.36Z » -> datetime aware (UTC), ou None."""
+    if not texte:
+        return None
+    try:
+        return datetime.fromisoformat(texte.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def generer_contact(dossier_sortie, url_base=None):
+    """Génère contact-stephan-bureau.xml (catalogue complet) dans le dossier.
+
+    Renvoie (nom du fichier, nombre d'épisodes). Le fichier n'est réécrit
+    que si son contenu change, pour ne pas créer de commits vides.
+    """
+    meta, tailles = _contact_metadonnees_et_tailles()
+    episodes = []
+    for clip in _contact_clips():
+        if not clip.get("AudioUrl") or not clip.get("Id"):
+            continue
+        diffuse_le = _contact_date(clip.get("PublishedUtc"))
+        duree = clip.get("DurationSeconds")
+        duree = int(round(duree)) if duree else None
+        lien = clip.get("EmbedUrl") or meta["lien"]
+        if lien.endswith("/embed"):
+            lien = lien[: -len("/embed")]
+        description_html = clip.get("DescriptionHtml") or ""
+        episodes.append(
+            {
+                "guid": clip["Id"],
+                "titre": clip.get("Title") or meta["titre"],
+                "lien": lien,
+                # Le HTML d'Omny contient des entités (&eacute;…) : on les
+                # décode pour que le lecteur affiche les accents, pas les codes.
+                "description": html_lib.unescape(description_html).strip()
+                or (clip.get("Description") or "").strip(),
+                "resume": (clip.get("Description") or "").strip(),
+                "diffuse_le": diffuse_le,
+                "duree": duree,
+                "audio_url": clip["AudioUrl"],
+                # Taille exacte du flux officiel quand on l'a, sinon
+                # estimation au débit habituel (128 kb/s).
+                "taille": tailles.get(clip["Id"])
+                or (duree * OCTETS_PAR_SECONDE if duree else 0),
+                "image": clip.get("ImageUrl"),
+                "saison": clip.get("Season"),
+                "episode": clip.get("Episode"),
+                "type_episode": (clip.get("EpisodeType") or "").lower() or None,
+            }
+        )
+    if not episodes:
+        raise FetchError("aucun épisode Contact récupéré chez Omny")
+    episodes.sort(
+        key=lambda e: e["diffuse_le"] or datetime.min.replace(tzinfo=timezone.utc),
+        reverse=True,
+    )
+
+    ET.register_namespace("itunes", ITUNES_NS)
+    ET.register_namespace("atom", ATOM_NS)
+    rss = ET.Element("rss", {"version": "2.0"})
+    canal = ET.SubElement(rss, "channel")
+    ET.SubElement(canal, "title").text = meta["titre"]
+    ET.SubElement(canal, "link").text = meta["lien"]
+    ET.SubElement(canal, "description").text = meta["description"]
+    ET.SubElement(canal, "language").text = meta["langue"]
+    ET.SubElement(canal, "copyright").text = meta["copyright"]
+    ET.SubElement(canal, f"{{{ITUNES_NS}}}author").text = meta["auteur"]
+    ET.SubElement(canal, f"{{{ITUNES_NS}}}summary").text = meta["description"]
+    ET.SubElement(canal, f"{{{ITUNES_NS}}}explicit").text = meta["explicite"]
+    ET.SubElement(canal, f"{{{ITUNES_NS}}}type").text = "episodic"
+    # Flux à usage personnel : ne pas l'inscrire dans les annuaires publics.
+    ET.SubElement(canal, f"{{{ITUNES_NS}}}block").text = "Yes"
+    if meta.get("categorie"):
+        ET.SubElement(
+            canal, f"{{{ITUNES_NS}}}category", {"text": meta["categorie"]}
+        )
+    if meta.get("image"):
+        image = ET.SubElement(canal, "image")
+        ET.SubElement(image, "url").text = meta["image"]
+        ET.SubElement(image, "title").text = meta["titre"]
+        ET.SubElement(image, "link").text = meta["lien"]
+        ET.SubElement(canal, f"{{{ITUNES_NS}}}image", {"href": meta["image"]})
+    if url_base:
+        ET.SubElement(
+            canal,
+            f"{{{ATOM_NS}}}link",
+            {
+                "href": url_base.rstrip("/") + "/" + CONTACT_FICHIER,
+                "rel": "self",
+                "type": "application/rss+xml",
+            },
+        )
+        ET.SubElement(canal, f"{{{ATOM_NS}}}link", {"href": HUB_WEBSUB, "rel": "hub"})
+    dates = [e["diffuse_le"] for e in episodes if e["diffuse_le"]]
+    if dates:
+        ET.SubElement(canal, "lastBuildDate").text = formater_date_rfc2822(max(dates))
+
+    for ep in episodes:
+        item = ET.SubElement(canal, "item")
+        ET.SubElement(item, "title").text = ep["titre"]
+        ET.SubElement(item, "link").text = ep["lien"]
+        ET.SubElement(item, "description").text = ep["description"] or ep["titre"]
+        if ep["resume"]:
+            ET.SubElement(item, f"{{{ITUNES_NS}}}summary").text = ep["resume"]
+        guid = ET.SubElement(item, "guid", {"isPermaLink": "false"})
+        guid.text = ep["guid"]
+        if ep["diffuse_le"]:
+            ET.SubElement(item, "pubDate").text = formater_date_rfc2822(ep["diffuse_le"])
+        if ep["duree"]:
+            ET.SubElement(item, f"{{{ITUNES_NS}}}duration").text = str(ep["duree"])
+        if ep["saison"]:
+            ET.SubElement(item, f"{{{ITUNES_NS}}}season").text = str(ep["saison"])
+        if ep["episode"]:
+            ET.SubElement(item, f"{{{ITUNES_NS}}}episode").text = str(ep["episode"])
+        if ep["type_episode"]:
+            ET.SubElement(item, f"{{{ITUNES_NS}}}episodeType").text = ep["type_episode"]
+        ET.SubElement(item, f"{{{ITUNES_NS}}}author").text = meta["auteur"]
+        ET.SubElement(item, f"{{{ITUNES_NS}}}explicit").text = meta["explicite"]
+        if ep["image"]:
+            ET.SubElement(item, f"{{{ITUNES_NS}}}image", {"href": ep["image"]})
+        ET.SubElement(
+            item,
+            "enclosure",
+            {
+                "url": ep["audio_url"],
+                "type": "audio/mpeg",
+                "length": str(ep["taille"] or 0),
+            },
+        )
+
+    contenu = ET.tostring(rss, encoding="utf-8", xml_declaration=True)
+    dossier_sortie = Path(dossier_sortie)
+    dossier_sortie.mkdir(parents=True, exist_ok=True)
+    chemin = dossier_sortie / CONTACT_FICHIER
+    if not chemin.exists() or chemin.read_bytes() != contenu:
+        chemin.write_bytes(contenu)
+    return CONTACT_FICHIER, len(episodes)
+
+
+# ---------------------------------------------------------------------------
 # Programme principal
 # ---------------------------------------------------------------------------
 
@@ -1077,6 +1347,12 @@ def main(argv=None):
     for url in urls:
         print(f"\nÉmission : {url}")
         try:
+            if url == CONTACT_CLE_LISTE:
+                # Balado Contact (Omny) : catalogue complet, voir plus haut.
+                nom, nb = generer_contact(options.sortie, url_base=options.url_base)
+                print(f"  -> {nom} : {nb} épisodes (catalogue complet Omny)")
+                total_fichiers += 1
+                continue
             nom, nb, stats = traiter_emission(url, options, cache, chemin_cache)
             print(f"  -> {nom} : {nb} épisodes avec audio "
                   f"({stats['sans_audio']} sans audio, "
