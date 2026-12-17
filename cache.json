@@ -40476,5 +40476,19 @@
   "tailles": {
    "10838475": 40864114
   }
+ },
+ "1243247": {
+  "titre": "Georg Friedrich Haendel et Le Messie, son œuvre la plus célèbre",
+  "lien": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243247/georg-friedrich-haendel-et-le-messie-son-oeuvre-la-plus-celebre",
+  "resume": "Georg Friedrich Haendel est l’un des géants de la musique baroque. Pierre Vachon, musicologue et directeur d’Action sociale et éducation à l’Opéra de Montréal, nous parle de la vie de l'artiste et nous dit en combien de jours il a composé Le Messie , son chef-d’œuvre. C’est un géant , affirme-t-il.",
+  "duree": 1380,
+  "diffuse_le": "2026-12-17T20:06:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10838547": "https://rcavmedias-download.akamaized.net/mp4/d22b414f-7215-44cb-863e-4ade37c25e25/2026-12-17_15_06_00_aujourdhuilhistoire_0000_128.mp4"
+  },
+  "tailles": {
+   "10838547": 30173526
+  }
  }
 }
