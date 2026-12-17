@@ -40462,5 +40462,19 @@
   "tailles": {
    "10834864": 41203226
   }
+ },
+ "1297278": {
+  "titre": "Jeudi 17 déc. 2026 : Jean-Sébastien Girard, Nathalie Petrowski, Hugo Dumas et Jean-François Roberge",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297278/jeudi-17-dec-2026-jean-sebastien-girard-nathalie-petrowski-hugo-dumas-et-jean-francois-roberge",
+  "resume": "Jean-François Roberge parle de son retour à l’enseignement. Nathalie Petrowski anime un quiz sur Denis Villeneuve. Et Hugo Dumas critique le film Année zéro , qu’il qualifie de vraiment pourri .",
+  "duree": 2053,
+  "diffuse_le": "2026-12-17T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10838475": "https://rcavmedias-download.akamaized.net/mp4/2d9dcc63-5766-4899-854b-bbafae95c507/2026-12-17_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10838475": 40864114
+  }
  }
 }
