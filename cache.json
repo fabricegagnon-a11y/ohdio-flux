@@ -40490,5 +40490,19 @@
   "tailles": {
    "10838547": 30173526
   }
+ },
+ "1296066": {
+  "titre": "17 décembre 1989 : le premier épisode des <em>Simpson</em>",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296066/17-decembre-1989-le-premier-episode-des-simpson",
+  "resume": "Homer, Marge, Bart, Lisa et Maggie Simpson débarquent à la télévision américaine le 17 décembre 1989 et à TQS en septembre 1991. C’est un succès instantané pour cette série qui, en 2026, diffuse sa 38e saison. Grande fan de cette émission culte, Hélène Laurin raconte comment cette famille dysfonctionnelle de Springfield a vu le jour et parle de l’importance de l’adaptation et du doublage québécois.",
+  "duree": 2010,
+  "diffuse_le": "2026-12-17T23:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10834866": "https://rcavmedias-download.akamaized.net/mp4/728d8e3d-a079-45b5-80b2-f4dbf4925081/2026-12-14_09_30_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10834866": 40166223
+  }
  }
 }
