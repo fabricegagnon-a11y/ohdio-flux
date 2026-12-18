@@ -10537,7 +10537,10 @@
   },
   "tailles": {
    "8894840": 30175855
-  }
+  },
+  "rediffusions": [
+   "2026-12-18T20:06:00+00:00"
+  ]
  },
  "805155": {
   "titre": "Jacques Bouchard, le vrai pionnier de la publicité québécoise",
@@ -40503,6 +40506,20 @@
   },
   "tailles": {
    "10834866": 40166223
+  }
+ },
+ "1297477": {
+  "titre": "Vendredi 18 déc. 2026 : Jean-Sébastien Girard, Régis Lebeaume et Joanne Liu",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297477/vendredi-18-dec-2026-jean-sebastien-girard-regis-lebeaume-et-joanne-liu",
+  "resume": "Jean-Philippe nous fait miroiter une chronique de Jean-Sébastien. Régis Labeaume craint un retour de François Legault en politique. Et l’urgentiste Joanne Liu parle de l’épidémie d’Ebola qui progresse en Afrique.",
+  "duree": 1937,
+  "diffuse_le": "2026-12-18T19:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10839327": "https://rcavmedias-download.akamaized.net/mp4/07af180c-1e31-488f-8639-eb0e360b2435/2026-12-18_11_42_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10839327": 39016470
   }
  }
 }
