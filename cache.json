@@ -40535,5 +40535,19 @@
   "tailles": {
    "10839145": 86811034
   }
+ },
+ "1297491": {
+  "titre": "Samedi 19 déc. 2026 : Olivier Niquet en brochette ",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297491/samedi-19-dec-2026-olivier-niquet-en-brochette",
+  "resume": "Paul St-Pierre Plamondon, Charles Milliard et Éric Duhaime s’offrent des cadeaux. Un hommage à Paul Martin s’est presque transformé en scandale. Et le retirement d’une étoile d’un sapin de la SAAQ à Laval cause toute une indignation.",
+  "duree": 2193,
+  "diffuse_le": "2026-12-19T12:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10839393": "https://rcavmedias-download.akamaized.net/mp4/df9fc4f8-e096-48da-84cb-d3d256319b65/2026-12-18_12_11_00_lajourneeestencorejeuneohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10839393": 43086545
+  }
  }
 }
