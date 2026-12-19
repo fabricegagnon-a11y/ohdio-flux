@@ -40521,5 +40521,19 @@
   "tailles": {
    "10839327": 39016470
   }
+ },
+ "1297416": {
+  "titre": "Le meilleur de la semaine du 14 décembre 2026",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297416/le-meilleur-de-la-semaine-du-14-decembre-2026",
+  "resume": "Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’adoption du calendrier grégorien, la fermeture de la centrale nucléaire de Tchernobyl, le Boston Tea Party et la diffusion du premier épisode des Simpson .",
+  "duree": 4948,
+  "diffuse_le": "2026-12-19T02:30:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10839145": "https://rcavmedias-download.akamaized.net/mp4/28913aa8-3fa6-4f25-83fa-1e7e93163335/2026-12-18_09_46_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10839145": 86811034
+  }
  }
 }
