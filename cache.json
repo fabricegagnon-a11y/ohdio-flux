@@ -40549,5 +40549,19 @@
   "tailles": {
    "10839393": 43086545
   }
+ },
+ "1297698": {
+  "titre": "<em>Dunesday</em>, et un petit chat roux",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard/1297698/dunesday-et-un-petit-chat-roux",
+  "resume": "Cette semaine, Pierre Brassard reçoit Nicolas Ouellet, Chanel Mings et Chloée Deblois, qui doivent répondre à des questions sur : le G20 organisé par Donald Trump, le départ de Paul Martin, l’échange de cadeaux à l’Assemblée nationale, une mystérieuse expérience parisienne, la consommation du comédien Mathieu Kassovitz, notre Denis Villeneuve national et Zeus le petit chat roux.",
+  "duree": 3194,
+  "diffuse_le": "2026-12-19T18:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10840160": "https://rcavmedias-download.akamaized.net/mp4/b2e0b230-219e-4423-97da-39255cb3fc17/2026-12-19_11_37_00_repeterlaquestionwweb_0000_128.mp4"
+  },
+  "tailles": {
+   "10840160": 58963561
+  }
  }
 }
