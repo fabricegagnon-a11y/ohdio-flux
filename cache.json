@@ -40563,5 +40563,19 @@
   "tailles": {
    "10840160": 58963561
   }
+ },
+ "1296468": {
+  "titre": "Chercher de la vie extraterrestre, avec Farah Alibay, de la NASA",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1296468/chercher-de-la-vie-extraterrestre-avec-farah-alibay-de-la-nasa",
+  "resume": "L’animateur Patrice Roy ne propose rien de moins qu’un voyage astral avec Farah Alibay, ingénieure en aérospatiale à la NASA. Avec elle, il tente de répondre à des questions qui donnent le vertige : quelle est la vraie taille de l'Univers? Y a-t-il de la vie sur d'autres planètes? Pourrait-on déménager sur Mars, comme le propose le milliardaire américain Elon Musk?",
+  "duree": 3196,
+  "diffuse_le": "2026-12-20T16:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10835903": "https://rcavmedias-download.akamaized.net/mp4/8bab364f-27a4-41ed-b96c-27f597b2907f/2026-12-15_10_06_34_horsdesondespatriceroyohdio_0000_128.mp4"
+  },
+  "tailles": {
+   "10835903": 58983862
+  }
  }
 }
