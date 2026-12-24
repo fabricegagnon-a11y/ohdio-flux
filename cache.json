@@ -5494,7 +5494,10 @@
   },
   "tailles": {
    "10551509": 30177992
-  }
+  },
+  "rediffusions": [
+   "2026-12-24T19:06:00+00:00"
+  ]
  },
  "1087728": {
   "titre": "La trêve de Noël de 1914&nbsp;: une belle histoire de paix en temps de guerre",
@@ -40585,6 +40588,20 @@
   },
   "tailles": {
    "10835903": 58983862
+  }
+ },
+ "1297580": {
+  "titre": "24 décembre 1781 : le premier sapin décoré en Amérique du Nord",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297580/24-decembre-1781-le-premier-sapin-decore-en-amerique-du-nord",
+  "resume": "À Vienne, le 24 décembre 1781, Mozart et Clementi s’affrontent lors d’un duel de piano organisé par l’empereur Joseph II. C’est aussi ce jour-là qu’un sapin aurait été décoré pour la première fois en Amérique du Nord, à… Sorel! L’historienne Marie-Eve Ouellet explique d’où vient cette tradition, et David Thibodeau rend hommage à Tarzan La Bottine Tyler et à Pierre Mad Dog Lefebvre, deux lutteurs décédés dans un accident de voiture le 24 décembre 1985.",
+  "duree": 1755,
+  "diffuse_le": "2026-12-24T17:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10839719": "https://rcavmedias-download.akamaized.net/mp4/8d4323e2-50ed-4283-bbee-7d137a8307f0/2026-12-18_16_09_00_lhistoireestencorejeune_0000_128.mp4"
+  },
+  "tailles": {
+   "10839719": 36123658
   }
  }
 }
