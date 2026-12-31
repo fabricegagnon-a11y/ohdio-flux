@@ -40618,5 +40618,19 @@
   "tailles": {
    "10839719": 36123658
   }
+ },
+ "1299801": {
+  "titre": "Pouvez-vous répéter 2026?",
+  "lien": "https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard/1299801/pouvez-vous-repeter-2026",
+  "resume": "Dans cette émission spéciale de 90 minutes, Pierre Brassard reçoit Virginie Fortin, Eve Landry et Francis Reddy pour revisiter l’actualité de l’année 2026. Ces personnalités devront répondre à des questions sur : les citations de Mark Carney, les élections provinciales, le slogan Bismillah, c’est les ténèbres , le « six seven » du pape, le retour de Céline Dion, Angine de Poitrine, le Kraft Dinner et Trump à la FIFA. David Beaucage chante aussi une chanson en direct pour conclure l’année.",
+  "duree": 4947,
+  "diffuse_le": "2026-12-31T17:00:00.000Z",
+  "rediffusion": false,
+  "media_urls": {
+   "10844541": "https://rcavmedias-download.akamaized.net/mp4/8d8cc5af-ea98-46eb-b758-0bc3dc8ad57b/2026-12-28_14_13_41_repeterlaquestionwweb_0000_128.mp4"
+  },
+  "tailles": {
+   "10844541": 86781932
+  }
  }
 }
